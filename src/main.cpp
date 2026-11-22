@@ -50,7 +50,7 @@ static char formatBuffer[100];
 #ifndef IAP_BOOT_LOADER
 #define IAP_BOOT_LOADER 1
 #endif
-#define LED_PIN PA_0
+
 // Diagnostic LED if available on this board
 #ifndef LED_PIN
 #  define LED_PIN NoPin
